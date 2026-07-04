@@ -1,0 +1,44 @@
+{
+  "wheat": [
+    { "mandiName": "Khanna Mandi (Punjab)", "pricePerQuintal": 2450, "trend": "stable" },
+    { "mandiName": "Indore Mandi (MP)", "pricePerQuintal": 2550, "trend": "up" },
+    { "mandiName": "Jaipur Mandi (Rajasthan)", "pricePerQuintal": 2400, "trend": "stable" },
+    { "mandiName": "Karnal Mandi (Haryana)", "pricePerQuintal": 2480, "trend": "up" },
+    { "mandiName": "Azadpur Mandi (Delhi)", "pricePerQuintal": 2600, "trend": "up" }
+  ],
+  "paddy": [
+    { "mandiName": "Khanna Mandi (Punjab)", "pricePerQuintal": 2200, "trend": "stable" },
+    { "mandiName": "Karnal Mandi (Haryana)", "pricePerQuintal": 2250, "trend": "up" },
+    { "mandiName": "Burdwan Mandi (West Bengal)", "pricePerQuintal": 2150, "trend": "down" },
+    { "mandiName": "Guntur Mandi (AP)", "pricePerQuintal": 2300, "trend": "stable" },
+    { "mandiName": "Raipur Mandi (Chhattisgarh)", "pricePerQuintal": 2180, "trend": "stable" }
+  ],
+  "onion": [
+    { "mandiName": "Lasalgaon Mandi (Maharashtra)", "pricePerQuintal": 2400, "trend": "down" },
+    { "mandiName": "Pimpalgaon Mandi (Maharashtra)", "pricePerQuintal": 2450, "trend": "down" },
+    { "mandiName": "Azadpur Mandi (Delhi)", "pricePerQuintal": 2800, "trend": "stable" },
+    { "mandiName": "Bangalore Mandi (Karnataka)", "pricePerQuintal": 2700, "trend": "up" },
+    { "mandiName": "Indore Mandi (MP)", "pricePerQuintal": 2350, "trend": "down" }
+  ],
+  "tomato": [
+    { "mandiName": "Kolar Mandi (Karnataka)", "pricePerQuintal": 1800, "trend": "up" },
+    { "mandiName": "Bangalore Mandi (Karnataka)", "pricePerQuintal": 1950, "trend": "up" },
+    { "mandiName": "Madanapalle Mandi (AP)", "pricePerQuintal": 1700, "trend": "stable" },
+    { "mandiName": "Azadpur Mandi (Delhi)", "pricePerQuintal": 2200, "trend": "up" },
+    { "mandiName": "Nashik Mandi (Maharashtra)", "pricePerQuintal": 1600, "trend": "down" }
+  ],
+  "potato": [
+    { "mandiName": "Agra Mandi (UP)", "pricePerQuintal": 1400, "trend": "stable" },
+    { "mandiName": "Farrukhabad Mandi (UP)", "pricePerQuintal": 1350, "trend": "stable" },
+    { "mandiName": "Azadpur Mandi (Delhi)", "pricePerQuintal": 1600, "trend": "up" },
+    { "mandiName": "Shimla Mandi (HP)", "pricePerQuintal": 1850, "trend": "up" },
+    { "mandiName": "Hooghly Mandi (West Bengal)", "pricePerQuintal": 1300, "trend": "down" }
+  ],
+  "cotton": [
+    { "mandiName": "Guntur Mandi (AP)", "pricePerQuintal": 7100, "trend": "stable" },
+    { "mandiName": "Rajkot Mandi (Gujarat)", "pricePerQuintal": 7250, "trend": "up" },
+    { "mandiName": "Abohar Mandi (Punjab)", "pricePerQuintal": 6900, "trend": "down" },
+    { "mandiName": "Adoni Mandi (Andhra Pradesh)", "pricePerQuintal": 7050, "trend": "stable" },
+    { "mandiName": "Yavatmal Mandi (Maharashtra)", "pricePerQuintal": 7150, "trend": "up" }
+  ]
+}
